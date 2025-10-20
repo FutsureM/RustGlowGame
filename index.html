@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust & Glow Incremental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="stats-panel" class="stats-panel top-left-panel">
+        <div class="stat-item" data-tooltip-id="total-points-tooltip"><span id="total-points-label">Total Points:</span> <span id="total-points-value">0</span></div>
+        <div class="stat-item"><span id="rebirths-label">Rebirths:</span> <span id="rebirths-value">R: 0 | SR: 0 | MR: 0</span></div>
+        <div class="stat-item" data-tooltip-id="playtime-tooltip"><span id="playtime-label">Playtime:</span> <span id="playtime-value">0h 0m 0s</span></div>
+    </div>
+    <div id="total-points-tooltip" class="stat-tooltip">Total lifetime points earned, including points spent.</div>
+    <div id="playtime-tooltip" class="stat-tooltip">D: 0, H: 0, M: 0, S: 0</div>
+
+    <div id="language-toggle" class="language-toggle">
+        <button id="lang-en" data-lang="en">Language: English</button>
+        <span class="lang-separator">/</span>
+        <button id="lang-es" data-lang="es">Español</button>
+    </div>
+
+    <div class="main-game">
+        <div id="counter" class="counter">0</div>
+
+        <button id="click-button" class="click-button">Click Me!</button>
+
+        <button id="upgrades-menu-button" class="upgrades-menu-button">UPGRADES</button>
+    </div>
+
+    <div id="upgrades-overlay" class="upgrades-overlay">
+        <div class="upgrades-menu">
+            <h2 id="upgrades-title">UPGRADES</h2>
+
+            <div class="upgrade-row">
+                <button id="upgrade-cp" class="upgrade-button cp-color" data-tooltip-id="tooltip-cp">CP</button>
+                <div id="tooltip-cp" class="tooltip"></div>
+                
+                <button id="upgrade-ap" class="upgrade-button ap-color" data-tooltip-id="tooltip-ap">AP</button>
+                <div id="tooltip-ap" class="tooltip"></div>
+                
+                <button id="upgrade-mac" class="upgrade-button mac-color" data-tooltip-id="tooltip-mac">MAC</button>
+                <div id="tooltip-mac" class="tooltip"></div>
+            </div>
+
+            <div class="upgrade-row">
+                <button id="mg1" class="upgrade-button mg1-color" data-tooltip-id="tooltip-mg1">MG1</button>
+                <div id="tooltip-mg1" class="tooltip"></div>
+                
+                <button id="mg2" class="upgrade-button mg2-color" data-tooltip-id="tooltip-mg2">MG2</button>
+                <div id="tooltip-mg2" class="tooltip"></div>
+                
+                <button id="mg3" class="upgrade-button mg3-color" data-tooltip-id="tooltip-mg3">MG3</button>
+                <div id="tooltip-mg3" class="tooltip"></div>
+            </div>
+
+            <div class="upgrade-row">
+                <button id="rebirth-r" class="upgrade-button r-color" data-tooltip-id="tooltip-r">R</button>
+                <div id="tooltip-r" class="tooltip"></div>
+
+                <button id="rebirth-sr" class="upgrade-button sr-color" data-tooltip-id="tooltip-sr">SR</button>
+                <div id="tooltip-sr" class="tooltip"></div>
+
+                <button id="rebirth-mr" class="upgrade-button mr-color" data-tooltip-id="tooltip-mr">MR</button>
+                <div id="tooltip-mr" class="tooltip"></div>
+            </div>
+            
+            <button id="close-menu-button" class="close-menu-button">
+                <span class="neon-x">X</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="warning-container">
+        <button id="reset-button" class="warning-button">WARNING</button>
+        <div id="reset-tooltip" class="warning-tooltip"></div> 
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
